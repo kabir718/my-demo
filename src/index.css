@@ -1,0 +1,39 @@
+
+
+@import "tailwindcss";
+h2,p{
+     font-family: "Poppins"
+}
+h1{
+     font-family: "IBM Plex Serif"
+}
+.button{
+filter: drop-shadow(10px 10px 4px #6f6d6d);
+}
+.drop{
+filter: drop-shadow(15px 19px 4px #1f1f1f);
+}
+.shadow{
+     box-shadow: 21px 20px 3px 0px rgba(179,179,179,0.75);
+-webkit-box-shadow: 21px 20px 3px 0px rgba(179,179,179,0.75);
+-moz-box-shadow: 21px 20px 3px 0px rgba(179,179,179,0.75);
+}
+.box{
+     box-shadow: 21px 20px 3px 0px rgba(22, 22, 22, 0.75);
+-webkit-box-shadow: 21px 20px 3px 0px rgba(36, 36, 36, 0.75);
+-moz-box-shadow: 21px 20px 3px 0px rgba(62, 62, 62, 0.75);
+}
+.crous li:hover{
+   font-weight: bold;  
+   cursor: pointer; 
+}
+
+
+.nev li:hover{
+     font-weight:800;
+     transition: all 0.2s ease; /* ✅ here */
+
+}
+input {
+     outline: 0;
+}
